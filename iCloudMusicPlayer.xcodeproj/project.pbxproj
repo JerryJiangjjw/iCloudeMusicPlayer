@@ -1,0 +1,409 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		08BB43028FF125AEFBA79B0C /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAE1B64D8B5652C8B5E6AA33 /* ContentView.swift */; };
+		110910A1BACC519E461DB93C /* AudioPlayerModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FDCEFD35F1A637E0138EDFD /* AudioPlayerModel.swift */; };
+		1A2B3C4D5E6F708192A3B4C5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5E6F708192A3B4C5D6E7F809 /* Assets.xcassets */; };
+		7879242FFBA526996393D64C /* iCloudMusicPlayerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAAF603AA0A9EF1F57CC6A75 /* iCloudMusicPlayerApp.swift */; };
+		9B0735FD0D09066DB144FD82 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAE1B64D8B5652C8B5E6AA33 /* ContentView.swift */; };
+		AEF5CD350CAEE70C5839D0DF /* iCloudMusicPlayerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAAF603AA0A9EF1F57CC6A75 /* iCloudMusicPlayerApp.swift */; };
+		C3D4E5F60718293A4B5C6D7E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5E6F708192A3B4C5D6E7F809 /* Assets.xcassets */; };
+		EE91874C33F4CC75FB707C53 /* AudioPlayerModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FDCEFD35F1A637E0138EDFD /* AudioPlayerModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2FDCEFD35F1A637E0138EDFD /* AudioPlayerModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPlayerModel.swift; sourceTree = "<group>"; };
+		4BF9BF5D0899AD8F9BC18DA0 /* iCloudMusicPlayerMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = iCloudMusicPlayerMac.app; path = "iCloud Music Player.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		4EDBC847DADF9040E963D7EF /* iCloud Music Player.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "iCloud Music Player.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		5E6F708192A3B4C5D6E7F809 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CAE1B64D8B5652C8B5E6AA33 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		DAAF603AA0A9EF1F57CC6A75 /* iCloudMusicPlayerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iCloudMusicPlayerApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		6F0FF5323D2969D90EC96800 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				2FDCEFD35F1A637E0138EDFD /* AudioPlayerModel.swift */,
+				CAE1B64D8B5652C8B5E6AA33 /* ContentView.swift */,
+				DAAF603AA0A9EF1F57CC6A75 /* iCloudMusicPlayerApp.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		7F8091A2B3C4D5E6F708192A /* Sources/iCloudMusicPlayer/Resources */ = {
+			isa = PBXGroup;
+			children = (
+				5E6F708192A3B4C5D6E7F809 /* Assets.xcassets */,
+			);
+			path = Sources/iCloudMusicPlayer/Resources;
+			sourceTree = "<group>";
+		};
+		B746630F33CDDBCC9E9C3E0E = {
+			isa = PBXGroup;
+			children = (
+				6F0FF5323D2969D90EC96800 /* Shared */,
+				7F8091A2B3C4D5E6F708192A /* Sources/iCloudMusicPlayer/Resources */,
+				FED9F61DB02331D7FFCB9F94 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FED9F61DB02331D7FFCB9F94 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4EDBC847DADF9040E963D7EF /* iCloud Music Player.app */,
+				4BF9BF5D0899AD8F9BC18DA0 /* iCloudMusicPlayerMac.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7E14F0511889C87E747AC00D /* iCloudMusicPlayer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 274FFDF4D0E77FABD7F53E48 /* Build configuration list for PBXNativeTarget "iCloudMusicPlayer" */;
+			buildPhases = (
+				9B15174EFDF944B3690AFDED /* Sources */,
+				E5F60718293A4B5C6D7E8F90 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = iCloudMusicPlayer;
+			packageProductDependencies = (
+			);
+			productName = iCloudMusicPlayer;
+			productReference = 4EDBC847DADF9040E963D7EF /* iCloud Music Player.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C8D3F5ACAD889E4640503168 /* iCloudMusicPlayerMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B6D09936005574F7D4527CE7 /* Build configuration list for PBXNativeTarget "iCloudMusicPlayerMac" */;
+			buildPhases = (
+				1F62A1AEF80B2163E3ABDA90 /* Sources */,
+				F60718293A4B5C6D7E8F901A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = iCloudMusicPlayerMac;
+			packageProductDependencies = (
+			);
+			productName = iCloudMusicPlayerMac;
+			productReference = 4BF9BF5D0899AD8F9BC18DA0 /* iCloudMusicPlayerMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9384117902AD9E508CB68D20 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = 997F4BA059A6FB57D329C53E /* Build configuration list for PBXProject "iCloudMusicPlayer" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = B746630F33CDDBCC9E9C3E0E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FED9F61DB02331D7FFCB9F94 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7E14F0511889C87E747AC00D /* iCloudMusicPlayer */,
+				C8D3F5ACAD889E4640503168 /* iCloudMusicPlayerMac */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E5F60718293A4B5C6D7E8F90 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A2B3C4D5E6F708192A3B4C5 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F60718293A4B5C6D7E8F901A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C3D4E5F60718293A4B5C6D7E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1F62A1AEF80B2163E3ABDA90 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EE91874C33F4CC75FB707C53 /* AudioPlayerModel.swift in Sources */,
+				08BB43028FF125AEFBA79B0C /* ContentView.swift in Sources */,
+				7879242FFBA526996393D64C /* iCloudMusicPlayerApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9B15174EFDF944B3690AFDED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				110910A1BACC519E461DB93C /* AudioPlayerModel.swift in Sources */,
+				9B0735FD0D09066DB144FD82 /* ContentView.swift in Sources */,
+				AEF5CD350CAEE70C5839D0DF /* iCloudMusicPlayerApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1722C7430723E4821290145D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 8C6DGZ86HT;
+				INFOPLIST_FILE = "Generated/iCloudMusicPlayer-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jerry.iCloudMusicPlayer;
+				PRODUCT_NAME = "iCloud Music Player";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5273C7775E90D1E46CDAD20D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 8C6DGZ86HT;
+				INFOPLIST_FILE = "Generated/iCloudMusicPlayer-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jerry.iCloudMusicPlayer;
+				PRODUCT_NAME = "iCloud Music Player";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		706D9B6A77FD7CDC3453D1CB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		BDC858C79A09F6F7B254EC18 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = iCloudMusicPlayerMac.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = "Generated/iCloudMusicPlayerMac-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jerry.iCloudMusicPlayer.mac;
+				PRODUCT_NAME = "iCloud Music Player";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		D6F5E1706A23900FDDF245CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = iCloudMusicPlayerMac.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = "Generated/iCloudMusicPlayerMac-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jerry.iCloudMusicPlayer.mac;
+				PRODUCT_NAME = "iCloud Music Player";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		E1B5C9262910A1E426D1CC1A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		274FFDF4D0E77FABD7F53E48 /* Build configuration list for PBXNativeTarget "iCloudMusicPlayer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5273C7775E90D1E46CDAD20D /* Debug */,
+				1722C7430723E4821290145D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		997F4BA059A6FB57D329C53E /* Build configuration list for PBXProject "iCloudMusicPlayer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E1B5C9262910A1E426D1CC1A /* Debug */,
+				706D9B6A77FD7CDC3453D1CB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B6D09936005574F7D4527CE7 /* Build configuration list for PBXNativeTarget "iCloudMusicPlayerMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BDC858C79A09F6F7B254EC18 /* Debug */,
+				D6F5E1706A23900FDDF245CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9384117902AD9E508CB68D20 /* Project object */;
+}
